@@ -22,6 +22,7 @@ class ClaimPatternTests(unittest.TestCase):
     def test_claim_phrases_match(self):
         self.assert_claims([
             "I'd like to work on this",
+            "Id like to take this",
             "I would like to take this one",
             "Can I take this one?",
             "/take",
